@@ -111,7 +111,8 @@ a:hover {
   text-underline-offset: 4px;
 }
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+.demo [role="tabpanel"]:focus-visible {
   outline: 3px solid #ce9540;
   outline-offset: 3px;
 }
@@ -233,11 +234,12 @@ h2 {
   padding: 14px 17px;
   cursor: pointer;
   position: relative;
+  -webkit-tap-highlight-color: rgb(55 118 95 / 14%);
 }
-.choices button[aria-pressed="true"] {
+.choices button[aria-selected="true"] {
   background: #e4eee7;
 }
-.choices button[aria-pressed="true"]:before {
+.choices button[aria-selected="true"]:before {
   content: "";
   position: absolute;
   left: 0;
@@ -256,13 +258,22 @@ h2 {
   margin-top: 2px;
 }
 .demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   background: #192a2c;
   color: #e5eee8;
   border-radius: 9px;
   padding: clamp(15px, 2.6vw, 36px);
   align-content: center;
-  min-height: 260px;
   min-width: 0;
+}
+.demo [role="tabpanel"] {
+  display: grid;
+  grid-area: 1 / 1 / span 3;
+  grid-template-rows: subgrid;
+}
+.demo [inert] {
+  visibility: hidden;
 }
 .demo-head {
   justify-content: space-between;
@@ -280,6 +291,7 @@ h2 {
   overflow-wrap: anywhere;
 }
 .demo table {
+  align-self: start;
   width: 100%;
   border-collapse: collapse;
   text-align: left;
@@ -389,10 +401,51 @@ h2 {
 }
 footer .wrap {
   justify-content: space-between;
-  padding-block: 21px;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-block: 17px;
+}
+footer nav {
+  flex-wrap: wrap;
+  gap: 0 20px;
 }
 footer a {
   font-size: 0.88rem;
+  padding-block: 6px;
+}
+.policy {
+  max-width: 45rem;
+  padding-block: clamp(36px, 6vw, 80px);
+  overflow-wrap: anywhere;
+}
+.policy h1 {
+  font-size: clamp(2.1rem, 5vw, 3.3rem);
+  letter-spacing: -0.06em;
+  line-height: 1.2;
+}
+.policy .updated {
+  color: var(--muted);
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+.policy section {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.policy h2 {
+  font-size: 1.35rem;
+  letter-spacing: -0.035em;
+}
+.policy section p {
+  margin-top: 10px;
+  line-height: 1.75;
+}
+.policy section a {
+  text-underline-offset: 3px;
+}
+.policy .button {
+  margin-top: 14px;
 }
 @media (max-width: 760px) {
   .wrap {
@@ -428,9 +481,6 @@ footer a {
   }
   .nav {
     min-height: 60px;
-  }
-  .demo {
-    min-height: 215px;
   }
 }
 @media (max-width: 385px) {

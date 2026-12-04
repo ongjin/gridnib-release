@@ -71,30 +71,40 @@
         <p class="eyebrow">GridNib Pro</p>
         <h2>운영 중에 자주 하는 일</h2>
         <div class="tool-grid">
-          <div class="choices" aria-label="기능 예시 선택">
+          <div
+            class="choices"
+            role="tablist"
+            aria-label="기능 예시 선택"
+            aria-orientation="vertical"
+          >
             <button
               type="button"
-              aria-pressed="true"
+              id="tab-compare"
+              role="tab"
+              aria-selected="true"
               aria-controls="compare"
-              data-view="compare"
             >
               <strong>환경 비교</strong
               ><span>두 SQL 조회 결과에서 달라진 행과 셀을 찾으세요.</span>
             </button>
             <button
               type="button"
-              aria-pressed="false"
+              id="tab-lookup"
+              role="tab"
+              aria-selected="false"
               aria-controls="lookup"
-              data-view="lookup"
+              tabindex="-1"
             >
               <strong>반복 조회</strong
               ><span>주문번호 하나로 SQL과 Redis를 함께 확인하세요.</span>
             </button>
             <button
               type="button"
-              aria-pressed="false"
+              id="tab-history"
+              role="tab"
+              aria-selected="false"
               aria-controls="history"
-              data-view="history"
+              tabindex="-1"
             >
               <strong>변경 이력</strong
               ><span
@@ -102,8 +112,13 @@
               >
             </button>
           </div>
-          <div class="demo" aria-live="polite">
-            <article id="compare">
+          <div class="demo">
+            <div
+              id="compare"
+              role="tabpanel"
+              aria-labelledby="tab-compare"
+              tabindex="0"
+            >
               <div class="demo-head">
                 <span>배송 정책 비교</span><small>예시 데이터</small>
               </div>
@@ -129,8 +144,14 @@
                   </tr>
                 </tbody>
               </table>
-            </article>
-            <article id="lookup" hidden>
+            </div>
+            <div
+              id="lookup"
+              role="tabpanel"
+              aria-labelledby="tab-lookup"
+              tabindex="0"
+              inert
+            >
               <div class="demo-head">
                 <span>주문 상태 확인</span><small>예시 데이터</small>
               </div>
@@ -156,8 +177,14 @@
                   </tr>
                 </tbody>
               </table>
-            </article>
-            <article id="history" hidden>
+            </div>
+            <div
+              id="history"
+              role="tabpanel"
+              aria-labelledby="tab-history"
+              tabindex="0"
+              inert
+            >
               <div class="demo-head">
                 <span>배송 정책 변경 이력</span><small>예시 데이터</small>
               </div>
@@ -178,7 +205,7 @@
                   </tr>
                 </tbody>
               </table>
-            </article>
+            </div>
           </div>
         </div>
       </section>
@@ -207,11 +234,9 @@
             </div>
           </div>
           <p class="fine">
-            Pro는 앱 설정에서 발급받은 라이선스 코드를 등록해 사용합니다. 월간
-            이용권은 갱신 키를 등록하는 방식입니다.
-            <a href="https://github.com/ongjin/gridnib-site/issues/new"
-              >Pro 이용 문의</a
-            >
+            Pro는 발급받은 코드를 앱 설정에 등록해 사용합니다. 월간 이용권은
+            새 코드로 갱신합니다. <a href="license.html">Pro 이용 및 구매 안내</a>
+            · <a href="mailto:me@zerry.co.kr">구매·환불 이메일 문의</a>
           </p>
         </div>
       </section>
@@ -242,8 +267,13 @@
     </main>
     <footer>
       <div class="wrap">
-        <b>GridNib</b
-        ><a href="https://github.com/ongjin/gridnib-site/releases">릴리스</a>
+        <b>GridNib</b>
+        <nav aria-label="하단 메뉴">
+          <a href="privacy.html">개인정보 처리 안내</a>
+          <a href="license.html">Pro 이용 안내</a>
+          <a href="mailto:me@zerry.co.kr">문의 · me@zerry.co.kr</a>
+          <a href="https://github.com/ongjin/gridnib-site/releases">릴리스</a>
+        </nav>
       </div>
     </footer>
   </body>
