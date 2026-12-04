@@ -93,8 +93,7 @@ nav {
   gap: clamp(12px, 2.4vw, 37px);
 }
 nav a,
-.text-link,
-.release {
+.text-link {
   font-weight: 600;
   text-decoration: none;
 }
@@ -321,7 +320,7 @@ h2 {
 }
 .price-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
   margin-top: 24px;
 }
@@ -329,7 +328,7 @@ h2 {
   border: 1px solid var(--border);
   border-radius: 8px;
   background: #f9fbf8;
-  padding: clamp(21px, 2.8vw, 38px);
+  padding: clamp(18px, 1.7vw, 26px);
 }
 .price.pro {
   background: #d8e9df;
@@ -355,7 +354,6 @@ h2 {
 .price li {
   margin: 3px 0;
 }
-.lifetime,
 .fine,
 .download p {
   color: var(--muted);
@@ -363,6 +361,9 @@ h2 {
 .fine {
   font-size: 0.92rem;
   margin-top: 15px;
+}
+.fine + .fine {
+  margin-top: 6px;
 }
 .download {
   display: flex;
@@ -374,28 +375,33 @@ h2 {
   margin: 8px 0 12px;
 }
 .downloads {
+  min-width: min(100%, 290px);
+  margin: 0;
+}
+.downloads div {
   display: grid;
-  gap: 10px;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.downloads dt {
+  font-weight: 700;
+}
+.downloads dd {
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.9rem;
 }
 .downloads small {
   font-weight: 500;
   font-size: 0.83rem;
+  margin-left: 3px;
 }
 .ink {
   background: var(--ink);
   color: white;
 }
-.line {
-  border: 1px solid #94a99d;
-}
-.release {
-  font-size: 0.9rem;
-  text-align: center;
-}
-.downloads .button {
-  justify-content: space-between;
-}
-.release:hover,
 .text-link:hover {
   text-decoration: underline;
 }
@@ -441,11 +447,26 @@ footer a {
   margin-top: 10px;
   line-height: 1.75;
 }
+.entitlements {
+  margin: 14px 0;
+}
+.entitlements dt {
+  margin-top: 14px;
+  font-weight: 700;
+}
+.entitlements dd {
+  margin: 3px 0 0;
+}
 .policy section a {
   text-underline-offset: 3px;
 }
 .policy .button {
   margin-top: 14px;
+}
+@media (min-width: 761px) and (max-width: 1050px) {
+  .price-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 760px) {
   .wrap {

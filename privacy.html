@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#101e21" />
     <title>개인정보 처리 안내 · GridNib</title>
-    <meta name="description" content="GridNib 홈페이지의 접속 기록, 이메일·공개 문의와 데스크톱 앱의 저장 데이터를 안내합니다." />
+    <meta name="description" content="GridNib 홈페이지 접속 기록, 이메일·공개 문의, 앱의 로컬 저장 및 MCP로 DB를 조회할 때 데이터가 전달되는 경로를 안내합니다." />
     <link rel="icon" href="assets/gridnib.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -50,15 +50,20 @@
         <h2>원격 DB와 터널에 연결할 때</h2>
         <p>원격 DB에서 쿼리를 실행하면 앱이 선택한 DB 서버와 통신합니다. SSH 또는 AWS Systems Manager(SSM)를 선택하면 설정한 SSH 서버나 AWS 서비스도 연결에 사용합니다. 해당 서비스의 접속·쿼리 기록은 서버 설정과 운영 정책에 따릅니다.</p>
       </section>
+      <section id="mcp">
+        <h2>AI 클라이언트에 DB 구조를 공유할 때</h2>
+        <p>Pro의 MCP 서버는 사용자 기기에서 실행됩니다. 사용자가 허용한 저장 연결 한 개에 대해 AI 클라이언트가 DB 객체 목록, 테이블 구조(열·키·인덱스), SQLite SELECT의 예상 실행계획을 요청할 수 있습니다. MCP는 테이블의 실제 데이터 행을 읽거나 수정하는 도구를 제공하지 않습니다. 사용자는 연결 허용을 철회할 수 있습니다.</p>
+        <p>도구가 반환한 구조와 실행계획은 AI 클라이언트로 전달됩니다. 외부 AI 서비스를 사용하는 클라이언트는 이 정보를 요청과 함께 해당 제공자에게 보낼 수 있습니다.</p>
+        <p>전달된 정보의 보관과 이용은 선택한 AI 클라이언트와 서비스의 설정 및 정책에 따릅니다. AI 서비스 이용 요금은 해당 제공자와 사용자의 계약에 따릅니다.</p>
+      </section>
     </main>
     <footer>
       <div class="wrap">
         <b>GridNib</b>
         <nav aria-label="하단 메뉴">
           <a href="privacy.html" aria-current="page">개인정보 처리 안내</a>
-          <a href="license.html">Pro 이용 안내</a>
+          <a href="license.html">이용권 안내</a>
           <a href="mailto:me@zerry.co.kr">문의 · me@zerry.co.kr</a>
-          <a href="https://github.com/ongjin/gridnib-site/releases">릴리스</a>
         </nav>
       </div>
     </footer>

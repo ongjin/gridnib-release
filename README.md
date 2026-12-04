@@ -1,10 +1,12 @@
 # GridNib 공개 사이트
 
-[공식 홈페이지](https://ongjin.github.io/gridnib-site/)와 [macOS·Windows 설치 파일](https://github.com/ongjin/gridnib-site/releases)을 제공합니다. 앱은 별도 비공개 저장소에서 개발합니다.
+[공식 홈페이지](https://ongjin.github.io/gridnib-site/)에서 제품, 요금제와 [플랫폼별 설치본 배포 상태](https://ongjin.github.io/gridnib-site/#download)를 안내합니다. 앱은 별도 비공개 저장소에서 개발합니다.
 
-홈페이지는 정적 HTML·CSS·JavaScript로 구성합니다. [개인정보 처리 안내](privacy.html)는 홈페이지 접속, GitHub 공개 문의와 앱의 로컬 저장 범위를 설명합니다. [Pro 이용 및 구매 안내](license.html)는 가격, 오프라인 키 등록·갱신, 구매 및 문의 경로를 설명합니다. 가격이나 문의 창구가 바뀌면 홈과 안내 페이지를 함께 갱신합니다. `main` 브랜치 루트가 GitHub Pages 게시 대상입니다. 로컬 미리보기는 저장소 루트에서 `python3 -m http.server 8000`을 실행한 뒤 브라우저로 확인하세요.
+홈페이지는 정적 HTML·CSS·JavaScript로 구성합니다. [개인정보 처리 안내](privacy.html)는 홈페이지 접속, 이메일·공개 문의, 앱의 로컬 저장과 MCP 도구 결과의 AI 클라이언트 전달을 설명합니다. [이용권 및 구매 안내](license.html)는 요금, 기존 사용자의 SQL 그리드 편집 권한, 오프라인 코드 등록·갱신과 문의 경로를 설명합니다. 가격이나 문의 창구가 바뀌면 홈과 안내 페이지를 함께 갱신합니다. `main` 브랜치 루트가 GitHub Pages 게시 대상입니다. 로컬 미리보기는 저장소 루트에서 `python3 -m http.server 8000`을 실행한 뒤 브라우저로 확인하세요.
 
-새 설치본은 버전별 GitHub Release에 첨부합니다. 홈페이지의 파일명·버전·릴리스 주소와 SHA-256 파일을 같은 릴리스에 맞춥니다.
+Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQLite 샘플의 그리드 편집을 제공합니다. Editor(월 2,900원)는 실제 SQL DB의 그리드 편집을 추가합니다. Pro(월 4,900원 또는 평생 1회 99,000원)는 Editor 기능, NoSQL, 환경 비교, 반복 조회, 로컬 변경 이력과 로컬 MCP를 포함합니다. 사용자가 허용한 연결 하나의 DB 구조 및 SQLite 예상 실행계획을 AI 클라이언트로 전달할 수 있습니다. AI 이용료는 사용자의 AI 서비스 요금제에 따릅니다.
+
+새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
 
 ## 직접 판매를 시작할 때
 

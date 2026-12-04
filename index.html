@@ -3,19 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>GridNib · SQL 기본 기능 평생 무료</title>
+    <title>GridNib · SQL 연결과 조회를 무료로</title>
     <meta
       name="description"
-      content="SQL 연결을 제한 없이 저장하고, 셀 수정부터 커밋까지 한 화면에서. macOS와 Windows용 데스크톱 DB 에디터 GridNib."
+      content="SQL 연결을 제한 없이 저장하고 쿼리와 테이블을 탐색하세요. Editor는 SQL 그리드 편집을, Pro는 NoSQL과 로컬 MCP를 지원합니다."
     />
-    <meta property="og:title" content="GridNib | SQL 기본 기능 평생 무료" />
+    <meta property="og:title" content="GridNib | SQL 연결과 조회를 무료로" />
     <meta
       property="og:description"
-      content="SQL 편집은 무료로. 두 환경의 데이터 비교와 SQL·Redis 반복 조회는 Pro로 이용하세요."
+      content="Free로 SQL을 조회하고 Editor로 셀을 편집하세요. Pro에서는 환경 비교, SQL·Redis 반복 조회, 변경 이력과 로컬 MCP를 사용할 수 있습니다."
     />
     <meta
       property="og:image"
-      content="https://ongjin.github.io/gridnib-site/assets/workspace.png"
+      content="https://ongjin.github.io/gridnib-site/assets/sql-console.png"
     />
     <meta name="theme-color" content="#101e21" />
     <link rel="icon" href="assets/gridnib.png" />
@@ -42,28 +42,27 @@
         <div class="wrap hero-grid">
           <div class="intro">
             <p class="eyebrow">데스크톱 DB 에디터</p>
-            <h1>SQL 기본 기능,<br /><em>평생 무료!</em></h1>
+            <h1>SQL 연결부터<br /><em>조회까지 무료.</em></h1>
             <p class="lead">
-              연결을 원하는 만큼 저장하세요. 테이블에서 셀을 고치고 변경 내용을
-              검토한 뒤 커밋할 수 있습니다.
+              연결을 원하는 만큼 저장하고 SQL 콘솔에서 쿼리를 실행하세요. SQLite 샘플에서는 셀을 편집하고 커밋할 수 있습니다.
             </p>
             <div class="cta">
-              <a class="button mint" href="#download">무료 다운로드</a
-              ><a class="text-link" href="#tools">Pro 도구 살펴보기</a>
+              <a class="button mint" href="#pricing">요금제 비교</a
+              ><a class="text-link" href="#download">설치본 배포 상태</a>
             </div>
             <p class="platforms">macOS Apple Silicon <b>·</b> Windows x64</p>
           </div>
           <figure class="workspace">
             <a
-              href="assets/workspace.png"
+              href="assets/sql-console.png"
               aria-label="GridNib 작업 화면 원본 열기"
               ><img
-                src="assets/workspace.png"
-                width="1340"
-                height="850"
-                alt="GridNib에서 SQLite 샘플 테이블의 구조와 SQL 조회 결과를 함께 보는 화면"
+                src="assets/sql-console.png"
+                width="1728"
+                height="1035"
+                alt="GridNib SQL 콘솔에서 SQLite 샘플의 projects와 releases 테이블을 조인해 프로젝트별 버전과 배포 채널을 조회한 화면"
             /></a>
-            <figcaption><span>실제 앱 화면</span>SQLite 샘플 데이터</figcaption>
+            <figcaption><span>SQL 콘솔</span>SQLite 샘플 조회 결과</figcaption>
           </figure>
         </div>
       </section>
@@ -110,6 +109,17 @@
               ><span
                 >이 기기에서 반영한 그리드 변경의 전후 값을 찾아보세요.</span
               >
+            </button>
+            <button
+              type="button"
+              id="tab-mcp"
+              role="tab"
+              aria-selected="false"
+              aria-controls="mcp"
+              tabindex="-1"
+            >
+              <strong>AI 클라이언트 연결 · MCP</strong>
+              <span>허용한 연결 하나의 테이블 구조를 AI와 살펴보세요.</span>
             </button>
           </div>
           <div class="demo">
@@ -206,6 +216,25 @@
                 </tbody>
               </table>
             </div>
+            <div
+              id="mcp"
+              role="tabpanel"
+              aria-labelledby="tab-mcp"
+              tabindex="0"
+              inert
+            >
+              <div class="demo-head">
+                <span>AI에서 확인하는 테이블 구조</span><small>사용 예시</small>
+              </div>
+              <p class="code">개발 DB · shipping_policy</p>
+              <table>
+                <thead><tr><th>열 이름</th><th>자료형</th><th>키</th></tr></thead>
+                <tbody>
+                  <tr><th>code</th><td>TEXT</td><td>기본 키</td></tr>
+                  <tr><th>amount</th><td>INTEGER</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </section>
@@ -214,55 +243,62 @@
           <h2>가격</h2>
           <div class="price-grid">
             <div class="price">
-              <h3>무료</h3>
-              <p class="amount">0원 <small>평생</small></p>
+              <h3>Free</h3>
+              <p class="amount">0원</p>
               <ul>
-                <li>SQL 연결 프로필 무제한 저장</li>
-                <li>SQL 조회, 셀 편집, 커밋과 롤백</li>
+                <li>SQL 연결 무제한 저장</li>
+                <li>SQL 콘솔과 테이블 탐색</li>
                 <li>SSH·AWS SSM 터널 연결</li>
+                <li>SQLite 샘플에서 그리드 편집</li>
+              </ul>
+            </div>
+            <div class="price">
+              <h3>Editor</h3>
+              <p class="amount">2,900원 <small>/ 월</small></p>
+              <ul>
+                <li>Free의 모든 기능</li>
+                <li>내 SQL DB에서 셀 수정, 행 추가·삭제</li>
+                <li>그리드 변경 검토, 커밋·롤백</li>
               </ul>
             </div>
             <div class="price pro">
               <h3>Pro</h3>
               <p class="amount">4,900원 <small>/ 월</small></p>
-              <p class="lifetime">또는 평생 이용권 110,000원</p>
               <ul>
-                <li>무료 플랜의 모든 기능과 NoSQL 연결</li>
+                <li>Editor의 모든 기능과 NoSQL 연결</li>
                 <li>SQL 환경 비교, SQL·Redis 반복 조회</li>
-                <li>이 기기에서 반영한 그리드 변경 이력</li>
+                <li>기기에 저장되는 그리드 변경 이력</li>
+                <li>로컬 MCP로 구조·SQLite 예상 실행계획 확인</li>
+              </ul>
+            </div>
+            <div class="price">
+              <h3>Pro 평생 이용권</h3>
+              <p class="amount">99,000원 <small>/ 1회</small></p>
+              <ul>
+                <li>Pro 월간권과 동일한 기능</li>
+                <li>만료일 없이 이용</li>
               </ul>
             </div>
           </div>
           <p class="fine">
-            Pro는 발급받은 코드를 앱 설정에 등록해 사용합니다. 월간 이용권은
-            새 코드로 갱신합니다. <a href="license.html">Pro 이용 및 구매 안내</a>
-            · <a href="mailto:me@zerry.co.kr">구매·환불 이메일 문의</a>
+            유료 이용권은 수동으로 코드를 발급합니다. 월간권은 자동 결제 없이 새 코드로 갱신합니다.
+            MCP 이용 시 AI 요금은 사용자가 선택한 AI 서비스의 요금제에 따릅니다.
+          </p>
+          <p class="fine">
+            이전 버전에서 무료로 SQL 그리드를 편집하셨다면 업데이트 후에도 해당 편집 권한을 유지합니다.
+            <a href="license.html">이용권 등록·갱신 및 기존 사용자 안내</a>
           </p>
         </div>
       </section>
-      <section id="download" class="wrap download">
+      <section id="download" class="wrap download" aria-labelledby="download-title">
         <div>
-          <p class="eyebrow">GridNib 0.3.0</p>
-          <h2>내 컴퓨터에 설치하기</h2>
-          <p>설치 후 ‘샘플 열기’로 SQLite 편집을 시작하세요.</p>
+          <h2 id="download-title">다운로드</h2>
+          <p>새 요금제를 적용한 설치본을 준비하고 있습니다.</p>
         </div>
-        <div class="downloads">
-          <a
-            class="button ink"
-            href="https://github.com/ongjin/gridnib-site/releases/download/v0.3.0/GridNib-0.3.0-macOS-arm64.pkg"
-            >macOS용 다운로드 <small>Apple Silicon · PKG</small></a
-          >
-          <a
-            class="button line"
-            href="https://github.com/ongjin/gridnib-site/releases/download/v0.3.0/GridNib-0.3.0-Windows-x64-Setup.exe"
-            >Windows용 다운로드 <small>x64 · EXE</small></a
-          >
-          <a
-            class="release"
-            href="https://github.com/ongjin/gridnib-site/releases/tag/v0.3.0"
-            >설치 안내와 SHA-256 확인</a
-          >
-        </div>
+        <dl class="downloads">
+          <div><dt>macOS <small>Apple Silicon</small></dt><dd>배포 준비 중</dd></div>
+          <div><dt>Windows <small>x64</small></dt><dd>배포 준비 중</dd></div>
+        </dl>
       </section>
     </main>
     <footer>
@@ -270,9 +306,8 @@
         <b>GridNib</b>
         <nav aria-label="하단 메뉴">
           <a href="privacy.html">개인정보 처리 안내</a>
-          <a href="license.html">Pro 이용 안내</a>
+          <a href="license.html">이용권 안내</a>
           <a href="mailto:me@zerry.co.kr">문의 · me@zerry.co.kr</a>
-          <a href="https://github.com/ongjin/gridnib-site/releases">릴리스</a>
         </nav>
       </div>
     </footer>
