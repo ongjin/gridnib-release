@@ -2,7 +2,7 @@
 
 [공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품, 요금제와 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 안내합니다. 앱은 별도 비공개 저장소에서 개발합니다.
 
-공식 사이트는 OCI에서 운영합니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html)와 [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)를 확인하세요. 이 저장소에서는 [Windows 설치 파일과 SHA-256](https://github.com/ongjin/gridnib-site/releases/latest)을 배포합니다. 홈페이지 수정과 배포는 앱 저장소의 `licensing/site/`에서 진행합니다.
+공식 사이트는 OCI에서 운영합니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html)와 [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)를 확인하세요. 이 저장소에서는 [Windows 설치 파일과 SHA-256](https://github.com/ongjin/gridnib-release/releases/latest)을 배포합니다. 홈페이지 수정과 배포는 앱 저장소의 `licensing/site/`에서 진행합니다.
 
 Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQLite 샘플의 그리드 편집을 제공합니다. Editor(월 2,900원)는 실제 SQL DB의 그리드 편집을 추가합니다. Pro(월 4,900원 또는 평생 1회 99,000원)는 Editor 기능, NoSQL, 환경 비교, 반복 조회, 로컬 변경 이력과 로컬 MCP를 포함합니다. 사용자가 허용한 연결 하나의 DB 구조 및 SQLite 예상 실행계획을 AI 클라이언트로 전달할 수 있습니다. AI 이용료는 사용자의 AI 서비스 요금제에 따릅니다.
 
