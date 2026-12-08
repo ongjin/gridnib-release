@@ -4,9 +4,20 @@
 
 공식 사이트는 OCI에서 운영합니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html)와 [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)를 확인하세요. 이 저장소에서는 [Windows 설치 파일과 SHA-256](https://github.com/ongjin/gridnib-release/releases/latest)을 배포합니다. 홈페이지 수정과 배포는 앱 저장소의 `licensing/site/`에서 진행합니다.
 
-Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQLite 샘플의 그리드 편집을 제공합니다. Editor(월 2,900원)는 실제 SQL DB의 그리드 편집을 추가합니다. Pro(월 4,900원 또는 평생 1회 99,000원)는 Editor 기능, NoSQL, 환경 비교, 반복 조회, 로컬 변경 이력과 로컬 MCP를 포함합니다. 사용자가 허용한 연결 하나의 DB 구조 및 SQLite 예상 실행계획을 AI 클라이언트로 전달할 수 있습니다. AI 이용료는 사용자의 AI 서비스 요금제에 따릅니다.
+Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQLite 샘플의 그리드 편집을 제공합니다. Editor(월 2,900원)는 실제 SQL DB의 그리드 편집을 추가합니다. Pro(월 4,900원 또는 평생 1회 99,000원)는 Editor 기능에 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다. 반복 조회에서는 주문번호 하나로 SQL 행, Redis 값, Elasticsearch·OpenSearch 문서를 함께 확인할 수 있습니다. AI 클라이언트는 사용자가 허용한 연결의 구조와 데이터를 조회하고 지원 SQL 엔진의 예상 실행 계획을 읽을 수 있습니다. AI 이용료는 사용자의 AI 서비스 요금제에 따릅니다.
 
 새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
+
+## SSH 서버의 SQLite 파일 조회
+
+0.7.0부터 Windows 앱에서 SSH 서버의 SQLite 파일을 읽기 전용으로 열 수 있습니다. 서버에는 POSIX 셸과 Java 21 이상이 필요합니다. [릴리스 목록](https://github.com/ongjin/gridnib-release/releases)에서 앱과 버전이 같은 `GridNib-<버전>-SQLite-SSH-worker.tar.gz`를 받아 `SHA256SUMS.txt`로 검증하세요. SSH 접속에 쓸 계정으로 서버에 로그인한 뒤 파일이 있는 디렉터리에서 실행하세요.
+
+```sh
+mkdir -p "$HOME/.local/share/gridnib"
+tar -xzf GridNib-0.7.0-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
+```
+
+GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택한 뒤 SSH 호스트와 서버에서 보이는 DB 절대 경로를 입력하세요.
 
 ## 직접 판매를 시작할 때
 
