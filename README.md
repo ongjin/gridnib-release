@@ -1,16 +1,18 @@
 # GridNib 공개 배포 저장소
 
-[공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품, 요금제와 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 안내합니다. 앱은 별도 비공개 저장소에서 개발합니다.
-
-공식 사이트는 OCI에서 운영합니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html)와 [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)를 확인하세요. 이 저장소에서는 [Windows 설치 파일과 SHA-256](https://github.com/ongjin/gridnib-release/releases/latest)을 배포합니다. 홈페이지 수정과 배포는 앱 저장소의 `licensing/site/`에서 진행합니다.
+[GridNib 공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품과 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 확인하세요. Windows x64 설치 파일, SSH 서버용 SQLite 작업자와 SHA-256 체크섬은 [최신 릴리스](https://github.com/ongjin/gridnib-release/releases/latest)에서 받을 수 있습니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)
 
 Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQLite 샘플의 그리드 편집을 제공합니다. Editor(월 2,900원)는 실제 SQL DB의 그리드 편집을 추가합니다. Pro(월 4,900원 또는 평생 1회 99,000원)는 Editor 기능에 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다. 반복 조회에서는 주문번호 하나로 SQL 행, Redis 값, Elasticsearch·OpenSearch 문서를 함께 확인할 수 있습니다. AI 클라이언트는 사용자가 허용한 연결의 구조와 데이터를 조회하고 지원 SQL 엔진의 예상 실행 계획을 읽을 수 있습니다. AI 이용료는 사용자의 AI 서비스 요금제에 따릅니다.
 
 새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
 
-## 0.8.0에서 달라진 점
+## 0.9.0에서 달라진 점
 
-왼쪽 목록에서 여러 DB를 열어 전환하면 각 연결의 SQL, 결과, 미커밋 작업이 유지됩니다. 저장 연결의 연필 버튼으로 접속 설정을 테스트하거나 프로필을 삭제할 수 있습니다. SQL 테이블 위 WHERE 입력은 현재 컬럼과 조건 연산자를 자동완성하고, 그리드에서 열 너비 조절과 JSON 상세 보기를 지원합니다. SSH·AWS SSM 터널 준비와 DB 로그인에는 각각의 대기 시간이 적용됩니다.
+- **여러 테이블을 탭으로 열기.** 탭마다 필터, 스크롤 위치, 열 너비와 아직 적용하지 않은 편집을 유지합니다. Windows에서는 `Ctrl+P`로 테이블을 찾고, `Ctrl+1`~`9`로 탭을 전환하고, `Ctrl+Shift+T`로 닫은 탭을 다시 엽니다.
+- **그리드 탐색과 내보내기.** 셀 범위를 선택해 복사하거나 현재 페이지에서 `Ctrl+F`로 값을 찾을 수 있습니다. 셀을 우클릭하면 그 값으로 필터를 걸거나 행 상세 정보를 보고, 외래 키가 가리키는 행을 새 탭에 열 수 있습니다. 선택 영역과 현재 페이지는 CSV·JSON·SQL INSERT로 복사하거나 저장하고, 여러 페이지의 콘솔 결과는 전체를 파일로 내보낼 수 있습니다.
+- **실행 중인 SQL 중단.** SQL 콘솔의 **중단** 버튼으로 실행 중인 문장을 멈추고 같은 연결의 탭에서 작업을 이어갑니다. SSH 원격 SQLite는 연결을 종료해 중단합니다. 쿼리 입력 시 객체 트리의 불필요한 갱신과 SQL 작업자의 초기 메모리 사용량도 줄였습니다.
+- **DB 비밀번호 자동 보관.** 연결을 저장하면 입력한 비밀번호를 Windows 자격 증명 관리자 또는 macOS 로그인 키체인에 보관합니다. 비밀번호가 없던 기존 프로필도 저장된 사용자 이름으로 로그인에 성공하면 다음 접속부터 보관한 비밀번호를 사용합니다.
+- **AI 접근 권한과 감사 기록.** Pro의 로컬 MCP에서는 AI 클라이언트마다 권한을 발급하고 볼 수 있는 연결을 지정합니다. 저장된 연결에 AI 전용 DB 계정을 설정할 수 있으며, 기존 MCP 설정은 기본 권한으로 이어집니다. **설정 → 감사 기록**에서 최근 90일간 이 기기에서 사용자가 실행한 SQL과 AI 요청의 수행 결과를 확인할 수 있습니다.
 
 ## SSH 서버의 SQLite 파일 조회
 
@@ -18,7 +20,7 @@ Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQL
 
 ```sh
 mkdir -p "$HOME/.local/share/gridnib"
-tar -xzf GridNib-0.8.0-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
+tar -xzf GridNib-0.9.0-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
 ```
 
 GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택한 뒤 SSH 호스트와 서버에서 보이는 DB 절대 경로를 입력하세요.
