@@ -8,13 +8,17 @@ Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQL
 
 새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
 
+## 0.8.0에서 달라진 점
+
+왼쪽 목록에서 여러 DB를 열어 전환하면 각 연결의 SQL, 결과, 미커밋 작업이 유지됩니다. 저장 연결의 연필 버튼으로 접속 설정을 테스트하거나 프로필을 삭제할 수 있습니다. SQL 테이블 위 WHERE 입력은 현재 컬럼과 조건 연산자를 자동완성하고, 그리드에서 열 너비 조절과 JSON 상세 보기를 지원합니다. SSH·AWS SSM 터널 준비와 DB 로그인에는 각각의 대기 시간이 적용됩니다.
+
 ## SSH 서버의 SQLite 파일 조회
 
 0.7.0부터 Windows 앱에서 SSH 서버의 SQLite 파일을 읽기 전용으로 열 수 있습니다. 서버에는 POSIX 셸과 Java 21 이상이 필요합니다. [릴리스 목록](https://github.com/ongjin/gridnib-release/releases)에서 앱과 버전이 같은 `GridNib-<버전>-SQLite-SSH-worker.tar.gz`를 받아 `SHA256SUMS.txt`로 검증하세요. SSH 접속에 쓸 계정으로 서버에 로그인한 뒤 파일이 있는 디렉터리에서 실행하세요.
 
 ```sh
 mkdir -p "$HOME/.local/share/gridnib"
-tar -xzf GridNib-0.7.0-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
+tar -xzf GridNib-0.8.0-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
 ```
 
 GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택한 뒤 SSH 호스트와 서버에서 보이는 DB 절대 경로를 입력하세요.
