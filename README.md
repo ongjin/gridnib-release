@@ -2,17 +2,16 @@
 
 [GridNib 공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품과 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 확인하세요. Windows x64 설치 파일, SSH 서버용 SQLite 작업자와 SHA-256 체크섬은 [최신 릴리스](https://github.com/ongjin/gridnib-release/releases/latest)에서 받을 수 있습니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)
 
-Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQLite 샘플의 그리드 편집을 제공합니다. Editor(월 2,900원)는 실제 SQL DB의 그리드 편집을 추가합니다. Pro(월 4,900원 또는 평생 1회 99,000원)는 Editor 기능에 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다. 반복 조회에서는 주문번호 하나로 SQL 행, Redis 값, Elasticsearch·OpenSearch 문서를 함께 확인할 수 있습니다. AI 클라이언트는 사용자가 허용한 연결의 구조와 데이터를 조회하고 지원 SQL 엔진의 예상 실행 계획을 읽을 수 있습니다. AI 이용료는 사용자의 AI 서비스 요금제에 따릅니다.
+Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM과 실제 SQL 데이터의 그리드 편집을 제공합니다. Pro는 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다. Pro 1년 구독은 14일 무료 체험 후 연 59,900원($49), Pro 평생은 1회 129,000원($99)입니다. 현재 운영 사이트에서 결제는 받지 않습니다. [이용약관](https://grid-nib.zerry.co.kr/terms.html) · [환불 규정](https://grid-nib.zerry.co.kr/refund.html)
 
 새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
 
-## 0.10.1에서 달라진 점
+## 0.11.0에서 달라진 점
 
-- **입력한 적 없는 터널 명령 확인.** 터널 명령은 이 컴퓨터의 GridNib에서 직접 입력한 것만 바로 실행합니다. 설정 폴더에 파일로 넣은 연결의 명령은 처음 실행하기 전에 명령 전체를 보여 주고 확인을 받습니다. 이전 버전에서 저장한 연결의 터널 명령도 업데이트 후 처음 열 때 한 번 묻습니다.
-- **사용자 드라이버 파일 확인.** 설정 폴더의 `drivers`에 넣은 파일은 처음 불러오기 전에 파일 이름을 보여 주고 확인을 받습니다. 파일이 바뀌거나 새로 들어오면 다시 묻습니다.
-- **확인 창이 없는 연결.** AI 읽기, 반복 조회와 환경 비교는 확인받지 않은 터널 명령이나 드라이버 파일이 있으면 연결하지 않고 GridNib 창에서 그 연결을 한 번 열라고 알립니다.
-- **CSV 내보내기.** `=`, `+`, `-`, `@`로 시작하는 글자 값 앞에 `'`를 붙여 스프레드시트가 수식으로 실행하지 않게 합니다. DB로 다시 들여올 파일이면 내보내기 창에서 끌 수 있습니다.
-- **기존 오프라인 키와 이용 조건.** GN1 키는 SQL 편집권 복구 키만 받습니다. Editor나 Pro 플랜의 GN1 키를 쓰고 있었다면 [me@zerry.co.kr](mailto:me@zerry.co.kr)로 문의해 GN2 등록 코드를 받으세요. 이용 조건에는 이용권 하나를 한 사람이 쓰는 것과 라이선스 확인을 우회하지 않는 것을 적었습니다.
+- **SQL 그리드 편집을 Free에 포함했습니다.** 실제 SQL 테이블과 편집 가능한 조회 결과에서 행을 추가·수정·삭제하고 변경을 검토해 커밋하거나 롤백할 수 있습니다.
+- **유료 기기 등록을 갱신합니다.** 기존 사용자는 업데이트 후 원래 GN2 코드와 발급 이메일로 같은 PC에서 한 번 다시 인증하세요. 새 등록 자리를 쓰지 않습니다. Windows에서는 P-256 서명을 지원하는 TPM이 필요합니다. 정식 앱은 기기의 키로 사용권을 자동 확인합니다. 기존 GN1 오프라인 키는 받지 않습니다.
+- 신규 Pro 1년권은 기기 1대, 평생권은 2대까지 등록합니다. 2대 조건으로 발급한 기존 이용권은 한도를 유지합니다. 유료 기능은 한 번에 한 기기에서 사용합니다.
+- 감사 기록에서 SQL 구문을 색상으로 구분하며, **기록 모두 삭제**로 이전 기록을 지울 수 있습니다. 데이터베이스를 지정하지 않은 PostgreSQL 연결은 기본 데이터베이스로 시작합니다.
 
 ## SSH 서버의 SQLite 파일 조회
 
@@ -20,7 +19,7 @@ Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM, SQL
 
 ```sh
 mkdir -p "$HOME/.local/share/gridnib"
-tar -xzf GridNib-0.10.1-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
+tar -xzf GridNib-0.11.0-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
 ```
 
 GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택한 뒤 SSH 호스트와 서버에서 보이는 DB 절대 경로를 입력하세요.
