@@ -1,12 +1,17 @@
 # GridNib 공개 배포 저장소
 
-[GridNib 공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품과 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 확인하세요. Windows x64 설치 파일, SSH 서버용 SQLite 작업자와 SHA-256 체크섬은 [최신 릴리스](https://github.com/ongjin/gridnib-release/releases/latest)에서 받을 수 있습니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)
+[GridNib 공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품과 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 확인하세요. Windows x64 설치 파일, SSH 서버용 SQLite 작업자와 SHA-256 체크섬은 [0.11.0 릴리스](https://github.com/ongjin/gridnib-release/releases/tag/v0.11.0)에서 받을 수 있습니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)
 
 Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM과 실제 SQL 데이터의 그리드 편집을 제공합니다. Pro는 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다. Pro 1년 구독은 14일 무료 체험 후 연 59,900원($49), Pro 평생은 1회 129,000원($99)입니다. 현재 운영 사이트에서 결제는 받지 않습니다. [이용약관](https://grid-nib.zerry.co.kr/terms.html) · [환불 규정](https://grid-nib.zerry.co.kr/refund.html)
 
 새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
 
 ## 0.11.0에서 달라진 점
+
+**배포 전환 안내**
+
+0.11.0의 Free 기능은 지금 사용할 수 있습니다. 기기 키 서버 전환을 기다리는 동안 기존 유료 이용자는 현재 버전을 계속 사용해 주세요. [기존 Windows용 0.10.1 설치본](https://github.com/ongjin/gridnib-release/releases/tag/v0.10.1)
+
 
 - **SQL 그리드 편집을 Free에 포함했습니다.** 실제 SQL 테이블과 편집 가능한 조회 결과에서 행을 추가·수정·삭제하고 변경을 검토해 커밋하거나 롤백할 수 있습니다.
 - **유료 기기 등록을 갱신합니다.** 기존 사용자는 업데이트 후 원래 GN2 코드와 발급 이메일로 같은 PC에서 한 번 다시 인증하세요. 새 등록 자리를 쓰지 않습니다. Windows에서는 P-256 서명을 지원하는 TPM이 필요합니다. 정식 앱은 기기의 키로 사용권을 자동 확인합니다. 기존 GN1 오프라인 키는 받지 않습니다.
