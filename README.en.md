@@ -1,59 +1,79 @@
-<h1 align="center"><img src="media/gridnib.png" alt="" width="40" align="center"> GridNib</h1>
+<h1 align="center"><img src="media/gridnib.png" alt="" width="40" align="center"> GridNib<br>Free SQL Editor</h1>
 
 <p align="center">
-  <strong>Edit query results in a grid and review each change before you commit.</strong><br>
-  A desktop database editor for 25 SQL and NoSQL engines
+  <strong>Writing an UPDATE just to fix one cell?</strong><br>
+  Edit it right in your query results. Review the old and new values side by side before you commit.
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/ongjin/gridnib-release/releases/latest">Download for Windows x64</a></strong> ·
-  <a href="https://grid-nib.zerry.co.kr/assets/demo-en.mp4">▶ 21-second demo</a> ·
-  <a href="https://grid-nib.zerry.co.kr/?lang=en#pricing">Try Pro free</a> ·
+  17 SQL engines including PostgreSQL, MySQL and Oracle<br>
+  <strong>Unlimited saved connections · No signup, payment or time limit</strong>
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/ongjin/gridnib-release/releases/latest">Free Windows x64 download</a></strong> ·
+  <a href="https://grid-nib.zerry.co.kr/assets/demo-en.mp4">▶ 21-second demo</a><br>
   <a href="https://grid-nib.zerry.co.kr/?lang=en">Website</a> ·
   <a href="README.md">한국어</a>
 </p>
 
 [![Querying releases and editing a note in the result grid. Click to watch the 21-second demo.](media/demo-en.jpg)](https://grid-nib.zerry.co.kr/assets/demo-en.mp4)
 
-## Make your first edit in the sample database
+## Try one edit before connecting your own database
 
-Choose **Open sample** to start with the built-in SQLite database. You can try the full editing workflow without an account or a database connection of your own.
+Install the file ending in `Windows-x64-Setup.exe` from the [latest release](https://github.com/ongjin/gridnib-release/releases/latest) and choose **Open sample**. The built-in SQLite database disappears when you disconnect.
 
 1. In the `releases` table, double-click the `note` cell in the row with `id` 3. Type `Stability release` and press Enter.
-2. Choose **Review changes** to see the row, the original value and your edit.
-3. Select **Apply to transaction**, then commit or roll back. The sample data disappears when you close the connection.
+2. Select **Review changes**. Check that only the `note` in row 3 changed, as shown below.
+3. Choose **Apply to transaction → Rollback**. Watch the cell return to `NULL`.
 
 ![Reviewing the note for row 3 in releases before changing NULL to Stability release](media/shot-review-en.png)
 
-## Use Free with your own SQL databases
+**[▶ Watch the same edit through review and commit](https://grid-nib.zerry.co.kr/assets/demo-en.mp4#t=14)**
 
-- **Connect** · Save unlimited SQL connections, including PostgreSQL, MySQL, MariaDB and Oracle. GridNib closes SSH and AWS SSM tunnels when you disconnect.
-- **Query** · Complete table and column names as you type, [follow foreign keys in a diagram](media/shot-erd-en.png) and inspect query plans for index usage.
-- **Edit** · Change cells in tables and editable query results. Pending edits stay in their tabs as you switch between them.
-- **Export** · Save results as CSV, JSON or SQL INSERT statements without rerunning the query.
+## What you can do for free on your own database
 
-## Trace an order across databases with GridNib Pro
+**Run SQL, edit cells, commit and roll back** on PostgreSQL, MySQL, MariaDB, Oracle, SQL Server and more. Free includes direct edits in tables and editable query results.
+
+- **Find the customer behind an order.** Right-click the `customer_id` foreign key in `orders` and choose **Open referenced row**. The customer opens in a new tab. Your order filters and pending edits stay in place.
+- **Catch a conflicting edit.** If someone changes the row after you load it, GridNib stops the update and shows you which columns changed.
+- **Double-check writes in production.** Turn on confirmation prompts for writes on production connections and for `UPDATE` or `DELETE` statements without a `WHERE` clause.
+- **Share a slow query's results.** Export the full result set to CSV, JSON or SQL INSERT statements without running the query again.
+
+![Selecting orders in the schema diagram highlights its links to customers, order_items and payments.](media/shot-erd-en.png)
+
+**[Download GridNib for free](https://github.com/ongjin/gridnib-release/releases/latest)** and choose **New connection** to open your own database. Free includes SSH and AWS SSM tunnels.
+
+## Free and Pro
+
+| Plan | US | South Korea | Usage |
+| --- | --- | --- | --- |
+| **Free** | **$0** | **₩0** | **No registration or time limit** |
+| Pro Annual | $49 per year | ₩59,900 per year | One device |
+| Pro Lifetime | $99 once | ₩129,000 once | Two devices, one in use at a time |
+
+Pro adds eight NoSQL engines, including Redis, MongoDB and Elasticsearch, plus the tools below.
+
+### Trace a stale order status with Pro
 
 A payment went through, but the app still shows the order as pending. In the **Repeatable lookups** demo, enter `A-1024` once. The SQL order and Elasticsearch document both say `paid`. Only the Redis cache still says `pending`.
 
 **[▶ Pro tools in 28 seconds](https://grid-nib.zerry.co.kr/assets/tools-en.mp4)** · [0:00 Compare environments](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=0) · [0:12 Repeatable lookups](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=12) · [0:21 Change history](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=21)
 
-[![Comparing free shipping thresholds in staging and production. Click to watch the Pro tools demo.](media/tools-en.jpg)](https://grid-nib.zerry.co.kr/assets/tools-en.mp4)
+<a href="https://grid-nib.zerry.co.kr/assets/tools-en.mp4"><img src="media/tools-en.jpg" width="560" alt="Comparing free shipping thresholds in staging and production. Click to watch the Pro tools demo."></a>
 
 - **Environment comparison and change history** · Find the free shipping rule that differs between staging and production. After editing it, check the before and after values in your local history.
 - **PostgreSQL query plans** · Save a baseline before adding an index, then [compare the plans for the same order lookup](media/shot-plan-en.png).
 - **[Local MCP](https://grid-nib.zerry.co.kr/mcp.html?lang=en)** · Choose which connections each AI client can read. Ask it to compare data across databases, then review and run the SQL it suggests.
 
-## [Choose a Pro plan](https://grid-nib.zerry.co.kr/?lang=en#pricing)
+<details>
+<summary>Pro trial, purchase and activation</summary>
 
-| Plan | US | South Korea | Devices |
-| --- | --- | --- | --- |
-| Annual | $49 per year | ₩59,900 per year | One |
-| Lifetime | $99 once | ₩129,000 once | Two, one in use at a time |
-
-Annual starts with a **14-day free trial** and requires a payment method. It renews yearly unless you cancel. Cancel before the trial ends to avoid the first charge. Lifetime is a one-time purchase without a trial. Paddle Checkout shows the final price in your currency, including applicable taxes.
+[Pro Annual](https://grid-nib.zerry.co.kr/?lang=en#pricing) starts with a **14-day free trial** and requires a payment method. It renews yearly unless you cancel. Cancel before the trial ends to avoid the first charge. Lifetime is a one-time purchase without a trial. Paddle Checkout shows the final price in your currency, including applicable taxes.
 
 Enter the registration code and purchase email under **Settings → License**. Pro activation on Windows requires TPM 2.0. [Manage your subscription](https://grid-nib.zerry.co.kr/license.html?lang=en#manage) to change your payment method or cancel.
+
+</details>
 
 ## Installation and support
 
