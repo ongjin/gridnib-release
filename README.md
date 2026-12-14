@@ -1,62 +1,76 @@
-# GridNib 공개 배포 저장소
+<h1 align="center"><img src="media/gridnib.png" alt="" width="40" align="center"> GridNib</h1>
 
-[GridNib 공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품과 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 확인하세요. Windows x64 설치 파일, SSH 서버용 SQLite 작업자와 SHA-256 체크섬은 [최신 릴리스](https://github.com/ongjin/gridnib-release/releases/latest)에서 받을 수 있습니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)
+<p align="center">
+  <strong>쿼리 결과를 표에서 고치고, 바뀐 셀만 확인한 뒤 커밋하세요.</strong><br>
+  25개 SQL·NoSQL 엔진을 한 화면에서 다루는 데스크톱 DB 에디터
+</p>
 
-Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM과 실제 SQL 데이터의 그리드 편집을 제공합니다. Pro는 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다.
+<p align="center">
+  <strong><a href="https://github.com/ongjin/gridnib-release/releases/latest">Windows x64 다운로드</a></strong> ·
+  <a href="https://grid-nib.zerry.co.kr/assets/demo-ko.mp4">▶ 21초 데모</a> ·
+  <a href="https://grid-nib.zerry.co.kr/?lang=ko#pricing">Pro 무료 체험</a> ·
+  <a href="https://grid-nib.zerry.co.kr/?lang=ko">홈페이지</a> ·
+  <a href="README.en.md">English</a>
+</p>
 
-새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
+[![SQL 콘솔에서 releases 테이블을 조회하고 note 셀을 수정하는 화면. 클릭하면 21초 데모가 열립니다.](media/demo-ko.jpg)](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4)
 
-## [GridNib Pro 구매 및 무료 체험](https://grid-nib.zerry.co.kr/#pricing)
+## 첫 커밋은 샘플 DB에서
 
-| 이용권 | 한국 가격 | 미국 가격 | 등록 기기 |
+설치 후 **샘플 열기**를 누르면 내장 SQLite 데이터베이스가 열립니다. 연결 정보나 계정 없이 바로 편집해 보세요.
+
+1. `releases` 테이블에서 `id`가 `3`인 행의 `note` 셀을 더블클릭하세요. `안정화 릴리스`를 입력하고 Enter를 누릅니다.
+2. **변경 검토**를 누르면 어느 행의 어떤 값이 바뀌었는지 한눈에 보입니다.
+3. **트랜잭션에 반영**을 누른 뒤 커밋하거나 롤백하세요. 샘플 데이터는 연결을 닫으면 사라집니다.
+
+![releases 테이블에서 id가 3인 행의 note가 NULL에서 안정화 릴리스로 바뀐 모습](media/shot-review-ko.png)
+
+## 내 SQL 데이터베이스에서도 무료로
+
+- **연결** · PostgreSQL, MySQL, MariaDB, Oracle 등 SQL 연결을 개수 제한 없이 저장하세요. SSH와 AWS SSM 터널은 연결을 닫을 때 함께 정리됩니다.
+- **조회** · 테이블과 열 이름을 자동완성하고, [관계도에서 외래 키를 따라](media/shot-erd-ko.png) 관련 테이블을 찾으세요. 실행 계획에서 인덱스 사용 여부도 확인할 수 있습니다.
+- **편집** · 테이블과 편집 가능한 쿼리 결과에서 셀을 수정하세요. 탭을 오가도 각 탭의 변경 사항이 남아 있습니다.
+- **내보내기** · 쿼리를 다시 실행하지 않고 결과를 CSV, JSON, SQL INSERT로 저장하세요.
+
+## GridNib Pro로 주문 상태 추적하기
+
+결제는 끝났는데 주문 화면에는 왜 아직 ‘대기’로 보일까요? Pro의 **반복 조회**에 주문번호 `A-1024`를 한 번 입력해 보세요. 데모에서는 SQL 주문과 Elasticsearch 문서가 모두 `paid`인데 Redis 캐시에만 `pending`이 남아 있습니다.
+
+**[▶ Pro 도구 28초 데모](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4)** · [0:00 환경 비교](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=0) · [0:12 반복 조회](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=12) · [0:22 변경 이력](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=22)
+
+[![스테이징과 운영의 무료 배송 기준을 비교하는 화면. 클릭하면 Pro 도구 데모가 열립니다.](media/tools-ko.jpg)](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4)
+
+- **환경 비교와 변경 이력** · 스테이징과 운영의 무료 배송 기준이 다른 행을 찾고, 수정한 셀의 이전 값과 새 값을 이 기기에서 확인하세요.
+- **PostgreSQL 실행 계획 비교** · 인덱스를 추가하기 전과 후의 계획을 저장하고 [같은 주문 조회가 어떻게 달라졌는지](media/shot-plan-ko.png) 확인하세요.
+- **[로컬 MCP](https://grid-nib.zerry.co.kr/mcp.html?lang=ko)** · AI 클라이언트마다 읽을 수 있는 연결을 선택하세요. AI가 여러 DB를 대조해 작성한 SQL은 직접 검토하고 실행합니다.
+
+## [Pro 이용권 선택](https://grid-nib.zerry.co.kr/?lang=ko#pricing)
+
+| 이용권 | 한국 | 미국 | 등록 기기 |
 | --- | --- | --- | --- |
-| Pro 연간권 | 연 59,900원 | 연 $49 | 1대 |
-| Pro 평생권 | 1회 129,000원 | 1회 $99 | 2대, 한 번에 1대 사용 |
+| 연간권 | 연 59,900원 | 연 $49 | 1대 |
+| 평생권 | 1회 129,000원 | 1회 $99 | 2대 중 한 번에 1대 사용 |
 
-연간권은 결제수단을 등록하면 14일간 무료로 체험할 수 있습니다. 체험이 끝나면 매년 자동 결제되며, 체험 종료 전에 해지하면 청구되지 않습니다. 평생권은 무료 체험 없이 한 번만 결제합니다. Paddle 결제창에서 국가별 통화와 세금이 반영된 최종 금액을 확인하세요.
+연간권은 결제수단을 등록하면 **14일 무료 체험**이 시작됩니다. 체험이 끝나면 매년 자동 결제되며, 체험 종료 전에 해지하면 청구되지 않습니다. 평생권은 무료 체험 없이 한 번만 결제합니다. 국가별 통화와 세금이 반영된 최종 금액은 Paddle 결제창에서 확인하세요.
 
-- **등록** · 체험 신청이나 결제가 끝나면 이메일로 등록 코드가 도착합니다. 앱의 **설정 → 라이선스**에서 코드와 구매 이메일로 인증하세요. Windows에서 Pro 등록에는 TPM 2.0이 필요합니다.
-- **구독 관리** · [이용권 안내](https://grid-nib.zerry.co.kr/license.html#manage)에서 Paddle 고객 포털을 열고 구매 이메일로 로그인해 결제 수단을 변경하거나 구독을 해지할 수 있습니다.
-- **문의** · 구매·환불·개인정보 문의는 [me@zerry.co.kr](mailto:me@zerry.co.kr)로 보내 주세요. 공개 가능한 기능 질문은 GitHub Issues에서도 받습니다.
+이메일로 받은 코드와 구매 이메일을 **설정 → 라이선스**에 입력하세요. Windows에서 Pro를 등록하려면 TPM 2.0이 필요합니다. 결제수단 변경과 해지는 [구독 관리](https://grid-nib.zerry.co.kr/license.html?lang=ko#manage)에서 할 수 있습니다.
 
-[이용약관](https://grid-nib.zerry.co.kr/terms.html) · [환불 규정](https://grid-nib.zerry.co.kr/refund.html)
+## 설치 및 지원
 
-## 0.12.1에서 달라진 점
+[최신 설치 파일과 SHA-256](https://github.com/ongjin/gridnib-release/releases/latest) · [버전별 릴리스 노트](https://github.com/ongjin/gridnib-release/releases) · [macOS 배포 상태](https://grid-nib.zerry.co.kr/?lang=ko#download)
 
-- 연결 목록이나 **연결 전환**에서 다른 DB를 열 때 연결 이름과 진행 단계가 한 단어씩 줄바꿈되던 문제를 고쳤습니다. 창이 좁아도 연결 이름과 터널 준비 상태를 한 줄씩 읽을 수 있습니다.
-- 연결을 기다리는 동안 탐색기 위치를 유지하고, 상단에는 선택한 연결의 환경을 표시합니다. 이전 DB의 테이블과 연결 상태는 새 연결을 여는 동안 숨깁니다.
+<details>
+<summary>SSH 서버의 SQLite 파일을 읽기 전용으로 열려면</summary>
 
-## 0.12.0에서 달라진 점
-
-- 연결 목록과 스키마 탐색기를 왼쪽에 모았습니다. 설정에서 양쪽으로 분리하거나 오른쪽으로 옮길 수 있습니다. 탭을 끌어 순서를 바꾸고 우클릭으로 고정하거나 다른 탭의 결과를 나란히 확인하세요.
-- 설정을 작업 탭으로 열고, 설정 이름을 검색하거나 바꾼 항목만 볼 수 있습니다. 테마, 글꼴, 행 높이, 연결별 환경 표시와 유휴 종료 시간도 조정할 수 있습니다.
-- **Ctrl+Shift+P**로 명령을 검색하세요. 키맵을 고르거나 단축키를 직접 지정할 수 있습니다. **Ctrl+Shift+F**로 객체와 열을 찾고 **Ctrl+Shift+L**로 SQL을 정리합니다.
-- SQL 편집기에서 **Ctrl+Enter**는 선택한 부분을 실행합니다. 선택한 내용이 없으면 기본적으로 커서가 있는 문장을 실행합니다. 편집기 전체를 실행하려면 **Ctrl+Shift+Enter**를 누르세요.
-- 운영으로 지정한 연결에 쓰거나 WHERE 없이 UPDATE·DELETE를 실행하기 전에 확인합니다. 연결별로 그리드를 읽기 전용으로 설정할 수 있습니다.
-- 저장한 SQL 연결을 열면 이전 탭과 SQL 문서를 복원합니다. 실행 전의 SQL도 기기에 평문으로 저장됩니다. **설정 → 일반**에서 복원을 끄고 **기록 및 저장 공간**에서 저장된 탭을 지울 수 있습니다. 시작할 때 자동 연결은 기본으로 꺼져 있습니다.
-
-## 0.11.1에서 달라진 점
-
-- 연결이 끊긴 뒤 새 연결 창에서 같은 프로필을 골라도 미적용 편집을 버릴지 먼저 확인합니다.
-- 그리드에서 잘못된 날짜와 시각을 입력하면 해당 변경 묶음을 롤백합니다.
-- SQL INSERT로 내보낼 때 바이너리 값을 보존하고 CSV와 JSON에서 중복 열 이름을 구분합니다. SSH 원격 SQLite의 바이너리를 내보내려면 서버 작업자도 0.11.1로 교체하세요.
-- 인증번호 재발송이 실패해도 유효한 기존 번호를 쓸 수 있습니다. 다시 요청할 수 있는 시간도 표시합니다.
-- SQL 커밋 시 라이선스 갱신 대기를 없앴습니다. 대용량 변경 이력을 저장한 뒤와 감사 기록을 열 때 메모리 사용량을 줄였습니다.
-
-## 0.11.0에서 달라진 점
-
-- **SQL 그리드 편집을 Free에 포함했습니다.** 실제 SQL 테이블과 편집 가능한 조회 결과에서 행을 추가·수정·삭제하고 변경을 검토해 커밋하거나 롤백할 수 있습니다.
-- **유료 기기 등록을 갱신합니다.** 기존 사용자는 업데이트 후 원래 GN2 코드와 발급 이메일로 같은 PC에서 한 번 다시 인증하세요. 새 등록 자리를 쓰지 않습니다. Windows에서는 P-256 서명을 지원하는 TPM이 필요합니다. 정식 앱은 기기의 키로 사용권을 자동 확인합니다. 기존 GN1 오프라인 키는 받지 않습니다.
-- 신규 Pro 1년권은 기기 1대, 평생권은 2대까지 등록합니다. 2대 조건으로 발급한 기존 이용권은 한도를 유지합니다. 유료 기능은 한 번에 한 기기에서 사용합니다.
-- 감사 기록에서 SQL 구문을 색상으로 구분하며, **기록 모두 삭제**로 이전 기록을 지울 수 있습니다. 데이터베이스를 지정하지 않은 PostgreSQL 연결은 기본 데이터베이스로 시작합니다.
-
-## SSH 서버의 SQLite 파일 조회
-
-0.7.0부터 Windows 앱에서 SSH 서버의 SQLite 파일을 읽기 전용으로 열 수 있습니다. 서버에는 POSIX 셸과 Java 21 이상이 필요합니다. [릴리스 목록](https://github.com/ongjin/gridnib-release/releases)에서 앱과 버전이 같은 `GridNib-<버전>-SQLite-SSH-worker.tar.gz`를 받아 `SHA256SUMS.txt`로 검증하세요. SSH 접속에 쓸 계정으로 서버에 로그인한 뒤 파일이 있는 디렉터리에서 실행하세요.
+서버에는 POSIX 셸과 Java 21 이상이 필요합니다. [Releases](https://github.com/ongjin/gridnib-release/releases)에서 앱과 같은 버전의 `GridNib-<버전>-SQLite-SSH-worker.tar.gz`를 받아 `SHA256SUMS.txt`와 대조하세요. 파일 이름을 `sqlite-worker.tar.gz`로 바꿔 서버로 옮긴 뒤 SSH 접속 계정으로 다음 명령을 실행하세요.
 
 ```sh
 mkdir -p "$HOME/.local/share/gridnib"
-tar -xzf GridNib-0.12.1-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
+tar -xzf sqlite-worker.tar.gz -C "$HOME/.local/share/gridnib"
 ```
 
-GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택한 뒤 SSH 호스트와 서버에서 보이는 DB 절대 경로를 입력하세요.
+GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택하고 SSH 호스트와 서버에 있는 DB 파일의 절대 경로를 입력합니다.
+
+</details>
+
+[기능 제안·버그 신고](https://github.com/ongjin/gridnib-release/issues) · [구매·환불 문의](mailto:me@zerry.co.kr) · [이용약관](https://grid-nib.zerry.co.kr/terms.html?lang=ko) · [환불 규정](https://grid-nib.zerry.co.kr/refund.html?lang=ko) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html?lang=ko)
