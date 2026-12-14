@@ -2,9 +2,24 @@
 
 [GridNib 공식 홈페이지](https://grid-nib.zerry.co.kr/)에서 제품과 [플랫폼별 설치본 배포 상태](https://grid-nib.zerry.co.kr/#download)를 확인하세요. Windows x64 설치 파일, SSH 서버용 SQLite 작업자와 SHA-256 체크섬은 [최신 릴리스](https://github.com/ongjin/gridnib-release/releases/latest)에서 받을 수 있습니다. [이용권 및 구매 안내](https://grid-nib.zerry.co.kr/license.html) · [개인정보 처리 안내](https://grid-nib.zerry.co.kr/privacy.html)
 
-Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM과 실제 SQL 데이터의 그리드 편집을 제공합니다. Pro는 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다. Pro 1년 구독은 14일 무료 체험 후 연 59,900원($49), Pro 평생은 1회 129,000원($99)입니다. 현재 운영 사이트에서 결제는 받지 않습니다. [이용약관](https://grid-nib.zerry.co.kr/terms.html) · [환불 규정](https://grid-nib.zerry.co.kr/refund.html)
+Free는 SQL 연결 무제한 저장, 콘솔, 테이블 탐색, SSH·AWS SSM과 실제 SQL 데이터의 그리드 편집을 제공합니다. Pro는 NoSQL, 환경 비교, 반복 조회, PostgreSQL 실행 계획 저장·비교, 로컬 변경 이력과 로컬 MCP를 더합니다.
 
 새 설치본과 SHA-256은 플랫폼별 검증을 마친 뒤 버전별 GitHub Release에 첨부합니다. 공개된 파일의 다운로드 주소를 확인한 뒤 공식 홈페이지에 연결하며, 준비 중인 플랫폼은 배포 상태만 표시합니다.
+
+## [GridNib Pro 구매 및 무료 체험](https://grid-nib.zerry.co.kr/#pricing)
+
+| 이용권 | 한국 가격 | 미국 가격 | 등록 기기 |
+| --- | --- | --- | --- |
+| Pro 연간권 | 연 59,900원 | 연 $49 | 1대 |
+| Pro 평생권 | 1회 129,000원 | 1회 $99 | 2대, 한 번에 1대 사용 |
+
+연간권은 결제수단을 등록하면 14일간 무료로 체험할 수 있습니다. 체험이 끝나면 매년 자동 결제되며, 체험 종료 전에 해지하면 청구되지 않습니다. 평생권은 무료 체험 없이 한 번만 결제합니다. Paddle 결제창에서 국가별 통화와 세금이 반영된 최종 금액을 확인하세요.
+
+- **등록** · 체험 신청이나 결제가 끝나면 이메일로 등록 코드가 도착합니다. 앱의 **설정 → 라이선스**에서 코드와 구매 이메일로 인증하세요. Windows에서 Pro 등록에는 TPM 2.0이 필요합니다.
+- **구독 관리** · [이용권 안내](https://grid-nib.zerry.co.kr/license.html#manage)에서 Paddle 고객 포털을 열고 구매 이메일로 로그인해 결제 수단을 변경하거나 구독을 해지할 수 있습니다.
+- **문의** · 구매·환불·개인정보 문의는 [me@zerry.co.kr](mailto:me@zerry.co.kr)로 보내 주세요. 공개 가능한 기능 질문은 GitHub Issues에서도 받습니다.
+
+[이용약관](https://grid-nib.zerry.co.kr/terms.html) · [환불 규정](https://grid-nib.zerry.co.kr/refund.html)
 
 ## 0.12.1에서 달라진 점
 
@@ -45,11 +60,3 @@ tar -xzf GridNib-0.12.1-SQLite-SSH-worker.tar.gz -C "$HOME/.local/share/gridnib"
 ```
 
 GridNib의 SQLite 연결에서 **SSH 원격 파일 (읽기 전용)**을 선택한 뒤 SSH 호스트와 서버에서 보이는 DB 절대 경로를 입력하세요.
-
-## 직접 판매를 시작할 때
-
-현재 홈페이지는 제품 소개와 설치 파일 배포에 사용합니다. 구매·환불·개인정보 문의는 [me@zerry.co.kr](mailto:me@zerry.co.kr)로 받고, 공개 가능한 기능 질문은 GitHub Issues에서도 받습니다.
-
-- 주문을 직접 받기 전에 판매 주체, 상호·대표자, 사업장 주소, 전화·이메일, 사업자등록번호와 통신판매업 신고 적용 여부를 확인합니다. 해당하는 판매자 표시·이용약관과 신고 정보를 실제 판매 화면에 반영합니다. [전자상거래법 제10조](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027062761) · [제13조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1027063329)
-- 구매 전에 확인할 최종 금액, 지급 방법·시기, 키 제공 방법·시점, 취소·환불 및 분쟁 접수 절차를 확정합니다. 디지털콘텐츠의 제공 개시와 청약철회 제한에는 별도 요건이 있어 키 발급만으로 환불 제한을 단정할 수 없습니다. [전자상거래법 제17·18조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029561303)
-- 이메일 문의의 실제 보유 기간과 파기 방법을 확정해 개인정보 안내에 반영합니다. 주문을 받으면 구매자 연락처와 결제 기록 등 실제 처리 항목·근거·목적, 보유 기간·파기 방법, 해당하는 제공·위탁, 권리 행사 방법과 담당 연락처를 반영한 처리방침을 공개합니다. [개인정보 보호법 제15조](https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034516315) · [제30조](https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029332499)
