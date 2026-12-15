@@ -29,7 +29,7 @@ Install the file ending in `Windows-x64-Setup.exe` from the [latest release](htt
 
 ![Reviewing the note for row 3 in releases before changing NULL to Stability release](media/shot-review-en.png)
 
-**[▶ Watch the same edit through review and commit](https://grid-nib.zerry.co.kr/assets/demo-en.mp4#t=14)**
+**[▶ Watch the same edit through review and commit](https://grid-nib.zerry.co.kr/assets/demo-en.mp4#t=14.182)**
 
 ## What you can do for free on your own database
 
@@ -58,7 +58,7 @@ Pro adds eight NoSQL engines, including Redis, MongoDB and Elasticsearch, plus t
 
 A payment went through, but the app still shows the order as pending. In the **Repeatable lookups** demo, enter `A-1024` once. The SQL order and Elasticsearch document both say `paid`. Only the Redis cache still says `pending`.
 
-**[▶ Pro tools in 28 seconds](https://grid-nib.zerry.co.kr/assets/tools-en.mp4)** · [0:00 Compare environments](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=0) · [0:12 Repeatable lookups](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=12) · [0:21 Change history](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=21)
+**[▶ Pro tools in 27 seconds](https://grid-nib.zerry.co.kr/assets/tools-en.mp4)** · [0:00 Compare environments](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=0) · [0:11 Repeatable lookups](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=11.424) · [0:21 Change history](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=20.712)
 
 <a href="https://grid-nib.zerry.co.kr/assets/tools-en.mp4"><img src="media/tools-en.jpg" width="560" alt="Comparing free shipping thresholds in staging and production. Click to watch the Pro tools demo."></a>
 

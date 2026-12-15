@@ -12,12 +12,12 @@
 
 <p align="center">
   <strong><a href="https://github.com/ongjin/gridnib-release/releases/latest">Windows x64 무료 다운로드</a></strong> ·
-  <a href="https://grid-nib.zerry.co.kr/assets/demo-ko.mp4">▶ 21초 데모</a><br>
+  <a href="https://grid-nib.zerry.co.kr/assets/demo-ko.mp4">▶ 22초 데모</a><br>
   <a href="https://grid-nib.zerry.co.kr/?lang=ko">홈페이지</a> ·
   <a href="README.en.md">English</a>
 </p>
 
-[![SQL 콘솔에서 releases 테이블을 조회하고 note 셀을 수정하는 화면. 클릭하면 21초 데모가 열립니다.](media/demo-ko.jpg)](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4)
+[![SQL 콘솔에서 releases 테이블을 조회하고 note 셀을 수정하는 화면. 클릭하면 22초 데모가 열립니다.](media/demo-ko.jpg)](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4)
 
 ## 샘플에서 한 칸만 바꿔 보세요
 
@@ -29,7 +29,7 @@
 
 ![releases 테이블에서 id가 3인 행의 note가 NULL에서 안정화 릴리스로 바뀐 모습](media/shot-review-ko.png)
 
-**[▶ 변경 검토부터 커밋까지 보기](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4#t=14)**
+**[▶ 변경 검토부터 커밋까지 보기](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4#t=14.187)**
 
 ## 내 DB에서도 여기까지 무료입니다
 
@@ -58,7 +58,7 @@ Pro에서는 Redis, MongoDB, Elasticsearch 등 NoSQL 엔진 8개와 아래 도�
 
 결제는 끝났는데 주문 화면에는 왜 아직 ‘대기’로 보일까요? Pro의 **반복 조회**에 주문번호 `A-1024`를 한 번 입력해 보세요. 데모에서는 SQL 주문과 Elasticsearch 문서가 모두 `paid`인데 Redis 캐시에만 `pending`이 남아 있습니다.
 
-**[▶ Pro 도구 28초 데모](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4)** · [0:00 환경 비교](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=0) · [0:12 반복 조회](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=12) · [0:22 변경 이력](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=22)
+**[▶ Pro 도구 27초 데모](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4)** · [0:00 환경 비교](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=0) · [0:11 반복 조회](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=11.362) · [0:21 변경 이력](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4#t=21.085)
 
 <a href="https://grid-nib.zerry.co.kr/assets/tools-ko.mp4"><img src="media/tools-ko.jpg" width="560" alt="스테이징과 운영의 무료 배송 기준을 비교하는 화면. 클릭하면 Pro 도구 데모가 열립니다."></a>
 
