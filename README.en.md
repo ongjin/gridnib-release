@@ -12,26 +12,28 @@
 
 <p align="center">
   <strong><a href="https://github.com/ongjin/gridnib-release/releases/latest">Free Windows x64 download</a></strong> ·
-  <a href="https://grid-nib.zerry.co.kr/assets/demo-en.mp4">▶ 21-second demo</a><br>
+  <a href="https://grid-nib.zerry.co.kr/assets/demo-en.mp4?v=0.14.0">▶ 22-second demo</a><br>
   <a href="https://grid-nib.zerry.co.kr/?lang=en">Website</a> ·
   <a href="README.md">한국어</a>
 </p>
 
-[![Querying releases and editing a note in the result grid. Click to watch the 21-second demo.](media/demo-en.jpg)](https://grid-nib.zerry.co.kr/assets/demo-en.mp4)
+[![Querying releases and editing a note in the result grid. Click to watch the 22-second demo.](media/demo-en.jpg)](https://grid-nib.zerry.co.kr/assets/demo-en.mp4?v=0.14.0)
 
 ## Try one edit before connecting your own database
 
 Install the file ending in `Windows-x64-Setup.exe` from the [latest release](https://github.com/ongjin/gridnib-release/releases/latest) and choose **Open sample**. The built-in SQLite database disappears when you disconnect.
 
 1. In the `releases` table, double-click the `note` cell in the row with `id` 3. Type `Stability release` and press Enter.
-2. Select **Review changes**. Check that only the `note` in row 3 changed, as shown below.
+2. Select **Review changes**. Check that only the `note` in row 3 changed. Choose **Preview SQL** to verify the UPDATE statement and its parameters.
 3. Choose **Apply to transaction → Rollback**. Watch the cell return to `NULL`.
 
 ![Reviewing the note for row 3 in releases before changing NULL to Stability release](media/shot-review-en.png)
 
-**[▶ Watch the same edit through review and commit](https://grid-nib.zerry.co.kr/assets/demo-en.mp4#t=14.182)**
+**[▶ Watch the same edit through review and commit](https://grid-nib.zerry.co.kr/assets/demo-en.mp4?v=0.14.0#t=14.226)**
 
 ## What you can do for free on your own database
+
+Free includes commercial use. Under **Saved connections → Import connections**, import basic PostgreSQL, MySQL and MariaDB endpoints from DataGrip `dataSources.xml` or DBeaver `data-sources.json`. Passwords stay behind. Configure TLS and tunnels separately. [Compare tools](https://grid-nib.zerry.co.kr/?lang=en#compare)
 
 **Run SQL, edit cells, commit and roll back** on PostgreSQL, MySQL, MariaDB, Oracle, SQL Server and more. Free includes direct edits in tables and editable query results.
 
@@ -58,13 +60,14 @@ Pro adds eight NoSQL engines, including Redis, MongoDB and Elasticsearch, plus t
 
 A payment went through, but the app still shows the order as pending. In the **Repeatable lookups** demo, enter `A-1024` once. The SQL order and Elasticsearch document both say `paid`. Only the Redis cache still says `pending`.
 
-**[▶ Pro tools in 27 seconds](https://grid-nib.zerry.co.kr/assets/tools-en.mp4)** · [0:00 Compare environments](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=0) · [0:11 Repeatable lookups](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=11.424) · [0:21 Change history](https://grid-nib.zerry.co.kr/assets/tools-en.mp4#t=20.712)
+**[▶ Pro tools in 27 seconds](https://grid-nib.zerry.co.kr/assets/tools-en.mp4?v=0.14.0)** · [0:00 Compare environments](https://grid-nib.zerry.co.kr/assets/tools-en.mp4?v=0.14.0#t=0) · [0:11 Repeatable lookups](https://grid-nib.zerry.co.kr/assets/tools-en.mp4?v=0.14.0#t=11.329) · [0:21 Change history](https://grid-nib.zerry.co.kr/assets/tools-en.mp4?v=0.14.0#t=20.661)
 
-<a href="https://grid-nib.zerry.co.kr/assets/tools-en.mp4"><img src="media/tools-en.jpg" width="560" alt="Comparing free shipping thresholds in staging and production. Click to watch the Pro tools demo."></a>
+<a href="https://grid-nib.zerry.co.kr/assets/tools-en.mp4?v=0.14.0"><img src="media/tools-en.jpg" width="560" alt="Comparing free shipping thresholds in staging and production. Click to watch the Pro tools demo."></a>
 
+- **Compare schemas** · Check columns, primary keys, foreign keys and indexes across open SQL connections.
 - **Environment comparison and change history** · Find the free shipping rule that differs between staging and production. After editing it, check the before and after values in your local history.
 - **PostgreSQL query plans** · Save a baseline before adding an index, then [compare the plans for the same order lookup](media/shot-plan-en.png).
-- **[Local MCP](https://grid-nib.zerry.co.kr/mcp.html?lang=en)** · Choose which connections each AI client can read. Ask it to compare data across databases, then review and run the SQL it suggests.
+- **[Local MCP](https://grid-nib.zerry.co.kr/mcp.html?lang=en)** · AI access is blocked by default. After upgrading, choose the connections each client may read under **Settings → AI connection (MCP) → Allowed for this grant**. Ask it to compare data across databases, then review and run the SQL it suggests.
 
 <details>
 <summary>Pro trial, purchase and activation</summary>
