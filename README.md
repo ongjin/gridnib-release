@@ -6,18 +6,18 @@
 </p>
 
 <p align="center">
-  PostgreSQL, MySQL, Oracle 등 17개 SQL 엔진<br>
+  PostgreSQL, MySQL, Oracle 등 SQL 연결 26개<br>
   <strong>저장 연결 무제한 · 가입과 결제 없이 계속 무료</strong>
 </p>
 
 <p align="center">
   <strong><a href="https://github.com/ongjin/gridnib-release/releases/latest">Windows x64 무료 다운로드</a></strong> ·
-  <a href="https://grid-nib.zerry.co.kr/assets/demo-ko.mp4?v=0.14.0">▶ 23초 데모</a><br>
+  <a href="https://grid-nib.zerry.co.kr/assets/demo-ko.mp4?v=0.15.0">▶ 22초 데모</a><br>
   <a href="https://grid-nib.zerry.co.kr/?lang=ko">홈페이지</a> ·
   <a href="README.en.md">English</a>
 </p>
 
-[![SQL 콘솔에서 releases 테이블을 조회하고 note 셀을 수정하는 화면. 클릭하면 23초 데모가 열립니다.](media/demo-ko.jpg)](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4?v=0.14.0)
+[![SQL 콘솔에서 releases 테이블을 조회하고 note 셀을 수정하는 화면. 클릭하면 22초 데모가 열립니다.](media/demo-ko.jpg)](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4?v=0.15.0)
 
 ## 샘플에서 한 칸만 바꿔 보세요
 
@@ -29,7 +29,7 @@
 
 ![releases 테이블에서 id가 3인 행의 note가 NULL에서 안정화 릴리스로 바뀐 모습](media/shot-review-ko.png)
 
-**[▶ 변경 검토부터 커밋까지 보기](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4?v=0.14.0#t=14.055)**
+**[▶ 변경 검토부터 커밋까지 보기](https://grid-nib.zerry.co.kr/assets/demo-ko.mp4?v=0.15.0#t=13.969)**
 
 ## 내 DB에서도 여기까지 무료입니다
 
@@ -46,6 +46,8 @@
 
 **[GridNib 무료 다운로드](https://github.com/ongjin/gridnib-release/releases/latest)** · 설치 후 **새 연결**에서 내 DB를 열어 보세요. SSH와 AWS SSM 터널도 무료로 쓸 수 있습니다.
 
+**JDBC 탭**에서 TiDB, YugabyteDB, SingleStore, Firebird, CUBRID, Vertica, Exasol, Informix, Ignite를 선택하세요. **Custom JDBC**에서는 직접 설치한 드라이버를 사용합니다. 셀 편집은 테이블의 키와 권한에 따라 달라집니다. Ignite의 **한 행 즉시 적용**은 롤백할 수 없습니다. [셀 편집 안내](https://grid-nib.zerry.co.kr/edit-cells.html?lang=ko)
+
 ## Free와 Pro 비교
 
 | 이용권 | 한국 | 미국 | 이용 조건 |
@@ -60,14 +62,14 @@ Pro에서는 Redis, MongoDB, Elasticsearch 등 NoSQL 엔진 8개와 아래 도�
 
 결제는 끝났는데 주문 화면에는 왜 아직 ‘대기’로 보일까요? Pro의 **반복 조회**에 주문번호 `A-1024`를 한 번 입력해 보세요. 데모에서는 SQL 주문과 Elasticsearch 문서가 모두 `paid`인데 Redis 캐시에만 `pending`이 남아 있습니다.
 
-**[▶ Pro 도구 27초 데모](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.14.0)** · [0:00 환경 비교](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.14.0#t=0) · [0:11 반복 조회](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.14.0#t=11.476) · [0:21 변경 이력](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.14.0#t=20.713)
+**[▶ Pro 도구 30초 데모](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.15.0)** · [0:00 환경 비교](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.15.0#t=0) · [0:14 반복 조회](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.15.0#t=13.567) · [0:23 변경 이력](https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.15.0#t=23.160)
 
-<a href="https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.14.0"><img src="media/tools-ko.jpg" width="560" alt="스테이징과 운영의 무료 배송 기준을 비교하는 화면. 클릭하면 Pro 도구 데모가 열립니다."></a>
+<a href="https://grid-nib.zerry.co.kr/assets/tools-ko.mp4?v=0.15.0"><img src="media/tools-ko.jpg" width="560" alt="스테이징과 운영의 무료 배송 기준을 비교하는 화면. 클릭하면 Pro 도구 데모가 열립니다."></a>
 
 - **스키마 비교** · 열린 SQL 연결에서 테이블의 열과 기본 키, 외래 키, 인덱스를 비교하세요.
 - **환경 비교와 변경 이력** · 스테이징과 운영의 무료 배송 기준이 다른 행을 찾고, 수정한 셀의 이전 값과 새 값을 이 기기에서 확인하세요.
 - **PostgreSQL 실행 계획 비교** · 인덱스를 추가하기 전과 후의 계획을 저장하고 [같은 주문 조회가 어떻게 달라졌는지](media/shot-plan-ko.png) 확인하세요.
-- **[로컬 MCP](https://grid-nib.zerry.co.kr/mcp.html?lang=ko)** · AI 접근은 기본 차단됩니다. 이전 버전에서 업데이트했다면 **설정 → AI 연결 (MCP) → 이 권한에 허용할 연결**에서 공유할 DB를 다시 선택하세요. AI가 여러 DB를 대조해 작성한 SQL은 직접 검토하고 실행합니다.
+- **[로컬 MCP](https://grid-nib.zerry.co.kr/mcp.html?lang=ko)** · AI 접근은 기본 차단됩니다. 0.13.0 이하에서 업데이트했다면 **설정 → AI 연결 (MCP) → 이 권한에 허용할 연결**에서 공유할 DB를 다시 선택하세요. AI가 여러 DB를 대조해 작성한 SQL은 직접 검토하고 실행합니다.
 
 <details>
 <summary>Pro 14일 무료 체험과 구매·등록 안내</summary>
@@ -79,6 +81,10 @@ Pro에서는 Redis, MongoDB, Elasticsearch 등 NoSQL 엔진 8개와 아래 도�
 </details>
 
 ## 설치 및 지원
+
+34개 프로필 중 31개에는 드라이버가 들어 있습니다. Db2와 Informix는 **드라이버 설치**에서 IBM 조건을 확인한 뒤 설치합니다. Vertica는 공급사 JAR를 **파일에서 설치**로 추가하세요.
+
+**Windows 통합 인증**을 사용하는 SQL Server와 LocalDB는 Microsoft JDBC Driver 13.6.3의 `mssql-jdbc_auth-13.6.3.x64.dll`을 `%APPDATA%\dev.ongjin.gridnib\drivers`에 직접 넣어야 합니다. SQL Server 계정과 비밀번호로 연결할 때는 이 DLL이 필요 없습니다.
 
 [최신 설치 파일과 SHA-256](https://github.com/ongjin/gridnib-release/releases/latest) · [버전별 릴리스 노트](https://github.com/ongjin/gridnib-release/releases) · [macOS 배포 상태](https://grid-nib.zerry.co.kr/?lang=ko#download)
 
